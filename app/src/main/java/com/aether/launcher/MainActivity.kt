@@ -18,15 +18,15 @@ import java.util.Locale
 class MainActivity : Activity() {
     private data class Theme(val name: String, val background: Int, val foreground: Int, val muted: Int, val accent: Int)
     private val themes = listOf(
-        Theme("Ember", 0xFF231B1B.toInt(), Color.WHITE, 0xFFB8A5A0.toInt(), 0xFFE87962.toInt()),
-        Theme("Paper", 0xFFF1F0EC.toInt(), 0xFF222222.toInt(), 0xFF777777.toInt(), 0xFF333333.toInt()),
-        Theme("Aurora", 0xFF11152C.toInt(), Color.WHITE, 0xFFB8B9D8.toInt(), 0xFF9C8BFF.toInt()),
-        Theme("Autumn", 0xFF34302C.toInt(), Color.WHITE, 0xFFD0C3B5.toInt(), 0xFFE9A18A.toInt()),
-        Theme("Mono", 0xFF171717.toInt(), Color.WHITE, 0xFF9A9A9A.toInt(), 0xFFE6E6E6.toInt()),
-        Theme("Sky", 0xFFD8EFF7.toInt(), 0xFF18313A.toInt(), 0xFF52717A.toInt(), 0xFF4C9DB8.toInt()),
-        Theme("Midnight", 0xFF050505.toInt(), Color.WHITE, 0xFFAAAAAA.toInt(), 0xFFE2E2E2.toInt()),
-        Theme("Dusk", 0xFF25272A.toInt(), Color.WHITE, 0xFFB4B6B8.toInt(), 0xFFB3A7A0.toInt()),
-        Theme("Blush", 0xFFF7E5E4.toInt(), 0xFF302526.toInt(), 0xFF806D6E.toInt(), 0xFFB77D82.toInt())
+        Theme("Blush Botanical", 0xFFF8E5E7.toInt(), 0xFF34272A.toInt(), 0xFF856D70.toInt(), 0xFFD38F9B.toInt()),
+        Theme("Midnight Type", 0xFF111111.toInt(), Color.WHITE, 0xFFA7A7A7.toInt(), 0xFFE7E7E7.toInt()),
+        Theme("Quiet Horizon", 0xFF242426.toInt(), Color.WHITE, 0xFFC0C0C0.toInt(), 0xFFBFC0C2.toInt()),
+        Theme("Noir Signature", 0xFF050506.toInt(), Color.WHITE, 0xFF9D9DA0.toInt(), 0xFFF1F1F1.toInt()),
+        Theme("Cloud Garden", 0xFFDFF4FB.toInt(), 0xFF263A45.toInt(), 0xFF526F7C.toInt(), 0xFF63B5D4.toInt()),
+        Theme("Violet Dusk", 0xFF14112F.toInt(), Color.WHITE, 0xFFC0B8DC.toInt(), 0xFFF2B96B.toInt()),
+        Theme("Amber City", 0xFF281D19.toInt(), Color.WHITE, 0xFFD0A18B.toInt(), 0xFFF36D42.toInt()),
+        Theme("Paper Minimal", 0xFFFAFAFA.toInt(), 0xFF1B1B1B.toInt(), 0xFF6B6B6B.toInt(), 0xFF2D2D2D.toInt()),
+        Theme("Watercolour Journey", 0xFF26323A.toInt(), Color.WHITE, 0xFFC3C9C9.toInt(), 0xFFC94D48.toInt())
     )
     private lateinit var root: LinearLayout
     private lateinit var scroll: ScrollView
