@@ -70,7 +70,7 @@ class MainActivity : Activity() {
         val t = themes[themeIndex]
         window.statusBarColor = t.background
         window.navigationBarColor = t.background
-        window.decorView.systemUiVisibility = if (themeIndex == 1 || themeIndex == 5 || themeIndex == 8)
+        window.decorView.systemUiVisibility = if (themeIndex == 0 || themeIndex == 4 || themeIndex == 7)
             View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR or View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR else 0
 
         root = LinearLayout(this).apply {
