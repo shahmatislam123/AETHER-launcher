@@ -162,6 +162,11 @@ class MainActivity : Activity() {
             }, LinearLayout.LayoutParams(0, dp(42), 1f))
             if (allApps) row.addView(TextView(this).apply {
                 text = if (favorites.contains(pkg)) "★" else "＋"; textSize = 17f; setTextColor(t.accent); gravity = Gravity.CENTER
+                setOnClickListener {
+                    if (favorites.contains(pkg)) favorites.remove(pkg) else favorites.add(pkg)
+                    savePrefs()
+                    renderAppList()
+                }
             }, LinearLayout.LayoutParams(dp(30), dp(42)))
             row.setOnClickListener { packageManager.getLaunchIntentForPackage(pkg)?.let { startActivity(it) } }
             row.setOnLongClickListener {
