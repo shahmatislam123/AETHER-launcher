@@ -8,6 +8,7 @@
     <application
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:label="AETHER Launcher"
+        android:icon="@drawable/ic_aether"
         android:allowBackup="true">
         <activity
             android:name=".MainActivity"
@@ -17,6 +18,10 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.HOME" />
                 <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
     </application>
