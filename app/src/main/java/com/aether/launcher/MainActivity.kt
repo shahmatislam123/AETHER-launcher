@@ -120,7 +120,7 @@ class MainActivity : Activity() {
         scroll = ScrollView(this).apply { isFillViewport = true }
         content = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(0, 0, dp(8), dp(20)) }
         scroll.addView(content)
-        body.addView(scroll, LinearLayout.LayoutParams(0, 0, 1f).apply { height = 0; weight = 1f })
+        body.addView(scroll, LinearLayout.LayoutParams(0, -1, 1f))
         if (allApps) {
             val alphabet = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; gravity = Gravity.CENTER }
             "ABCDEFGHIJKLMNOPQRSTUVWXYZ".forEach { letter ->
